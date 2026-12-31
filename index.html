@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe8f1">
+  <title>For Riri — Happy New Year 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="petals" id="petals"></div>
+
+  <main>
+    <section class="screen opening active" id="opening">
+      <div class="tiny-label">A LITTLE SOMETHING FOR YOU</div>
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope-shadow"></div>
+        <div class="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-peek">for riri ♡</div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="seal">♡</div>
+        </div>
+      </div>
+      <h1>something special<br><em>for you, Riri.</em></h1>
+      <p class="opening-sub">ada sedikit pesan yang mau aku kasih ke kamu...</p>
+      <button class="primary-btn" id="openBtn">Buka surat <span>♡</span></button>
+      <p class="small-note">tap amplopnya juga boleh ✧</p>
+    </section>
+
+    <section class="screen message-screen" id="messages">
+      <header class="topbar">
+        <span class="brand">for riri <b>♡</b></span>
+        <span class="year-pill">2027 EDITION</span>
+      </header>
+      <div class="message-shell">
+        <div class="progress-row">
+          <span id="chapterLabel">01 / 04</span>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <span class="little-star">✧</span>
+        </div>
+        <article class="message-card" id="messageCard">
+          <div class="photo-frame">
+            <img id="messagePhoto" src="assets/photo1.jpg" alt="Foto untuk pesan pertama">
+            <span class="photo-sticker">a little memory ♡</span>
+          </div>
+          <div class="message-copy">
+            <div class="eyebrow" id="messageEyebrow">A NOTE FOR YOU</div>
+            <h2 id="messageTitle">Haiiii, Ririiii!</h2>
+            <p id="messageText"></p>
+            <div class="signature" id="messageSignature">with a little love ♡</div>
+          </div>
+        </article>
+        <div class="nav-row">
+          <button class="back-btn" id="backBtn" disabled>← Kembali</button>
+          <button class="next-btn" id="nextBtn">Pesan berikutnya <span>→</span></button>
+        </div>
+        <div class="dots" id="dots"></div>
+      </div>
+      <footer class="page-footer">made with a little thought of you <span>♡</span></footer>
+    </section>
+
+    <section class="screen ending" id="ending">
+      <div class="fireworks" id="fireworks"></div>
+      <div class="ending-content">
+        <div class="ending-kicker">A NEW CHAPTER BEGINS</div>
+        <div class="big-heart">♡</div>
+        <h2>Happy New Year,<br><em>Ririiii!</em></h2>
+        <p>semoga 2027 punya banyak hal baik buat kamu.</p>
+        <div class="ending-year">2027</div>
+        <button class="primary-btn" id="replayBtn">Baca lagi dari awal ↺</button>
+      </div>
+    </section>
+  </main>
+  <audio id="bgMusic" src="assets/lagu.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
